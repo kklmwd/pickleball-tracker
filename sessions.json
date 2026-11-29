@@ -1,47 +1,13 @@
 {
-  "generatedAt": "2026-11-28T23:39:11.380Z",
+  "generatedAt": "2026-11-29T07:22:41.325Z",
   "sources": {
     "Playtomic": "failed",
-    "Reclub": "3 found"
+    "Reclub": "4 found"
   },
   "warnings": [
-    "Playtomic failed: 404 Not Found for https://playtomic.com/api/v1/tenants?sport_id=PICKLEBALL&coordinate=1.3521%2C103.8198&radius=30000&size=100&page=0 (<!DOCTYPE html><html id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\")"
+    "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
   ],
   "sessions": [
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "Jalan Kayu",
-      "venue": "The Sports Arina @ Jalan Kayu",
-      "address": "20a Fernvale Road, Singapore",
-      "title": "Intermediate Pickleball @ Jalan Kayu TSA Court 3",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/IBPDYN",
-      "start": "2026-11-29T12:00:00+08:00",
-      "end": "2026-11-29T14:00:00+08:00",
-      "capacity": 7,
-      "spots": 0,
-      "price": "14 SGD",
-      "id": "reclub:IBPDYN",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "East",
-      "venue": "Pasir Ris Primary School",
-      "address": "5 Pasir Ris Street 21, Singapore",
-      "title": "Pickleball @ Pasir Ris Primary School ",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/KISW6A",
-      "start": "2026-11-29T13:00:00+08:00",
-      "end": "2026-11-29T15:00:00+08:00",
-      "capacity": 7,
-      "spots": 0,
-      "price": "4 SGD",
-      "id": "reclub:KISW6A",
-      "isNew": false
-    },
     {
       "source": "reclub",
       "kind": "meet",
@@ -58,6 +24,57 @@
       "price": "8 SGD",
       "id": "reclub:3HMSSJ",
       "isNew": false
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "Jalan Kayu",
+      "venue": "The Sports Arina @ Jalan Kayu",
+      "address": "20a Fernvale Road, Singapore",
+      "title": "Pickleball Doubles @ TSA JK",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/BBXF4Y",
+      "start": "2026-11-30T10:00:00+08:00",
+      "end": "2026-11-30T12:00:00+08:00",
+      "capacity": 7,
+      "spots": 1,
+      "price": "12 SGD",
+      "id": "reclub:BBXF4Y",
+      "isNew": true
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "Play! Pickle (Pickleball + Tennis Academy)",
+      "address": "10 Tebing Lane, Singapore",
+      "title": "Pickleball Social with Patrick",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/C012MK",
+      "start": "2026-11-30T19:00:00+08:00",
+      "end": "2026-11-30T21:00:00+08:00",
+      "capacity": 8,
+      "spots": 0,
+      "price": "10 SGD",
+      "id": "reclub:C012MK",
+      "isNew": true
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "Jalan Kayu",
+      "venue": "The Sports Arina @ Jalan Kayu",
+      "address": "20a Fernvale Road, Singapore",
+      "title": "30 Nov Evening pickleball @ Jalan Kayu",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/9D7AQO",
+      "start": "2026-11-30T20:00:00+08:00",
+      "end": "2026-11-30T22:00:00+08:00",
+      "capacity": 7,
+      "spots": 0,
+      "price": "13 SGD",
+      "id": "reclub:9D7AQO",
+      "isNew": true
     }
   ]
 }
