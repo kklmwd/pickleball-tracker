@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T08:14:52.442Z",
+  "generatedAt": "2026-11-30T22:30:00.059Z",
   "sources": {
     "Playtomic": "failed",
-    "Reclub": "4 found"
+    "Reclub": "2 found"
   },
   "warnings": [
     "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
@@ -12,52 +12,18 @@
       "source": "reclub",
       "kind": "meet",
       "area": "East",
-      "venue": "Block 392 HDB Tampines",
-      "address": "392 Tampines Avenue 7, Singapore",
-      "title": "🍙 Intermediate Social with Daren",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/EQHB44",
-      "start": "2026-11-30T17:00:00+08:00",
-      "end": "2026-11-30T21:00:00+08:00",
-      "capacity": 7,
-      "spots": 0,
-      "price": "1 SGD",
-      "id": "reclub:EQHB44",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "East",
       "venue": "Play! Pickle (Pickleball + Tennis Academy)",
-      "address": "10 Tebing Lane, Singapore",
-      "title": "Pickleball Social with Patrick",
+      "address": "750a Chai Chee Road, #8th Floor, Singapore",
+      "title": "1 Dec  / 7-9 pm ",
       "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/C012MK",
-      "start": "2026-11-30T19:00:00+08:00",
-      "end": "2026-11-30T21:00:00+08:00",
-      "capacity": 8,
-      "spots": 0,
-      "price": "10 SGD",
-      "id": "reclub:C012MK",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "Jalan Kayu",
-      "venue": "The Sports Arina @ Jalan Kayu",
-      "address": "20a Fernvale Road, Singapore",
-      "title": "30 Nov Evening pickleball @ Jalan Kayu",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/9D7AQO",
-      "start": "2026-11-30T20:00:00+08:00",
-      "end": "2026-11-30T22:00:00+08:00",
+      "url": "https://reclub.co/m/1M30WZ",
+      "start": "2026-12-01T19:00:00+08:00",
+      "end": "2026-12-01T21:00:00+08:00",
       "capacity": 7,
-      "spots": 0,
-      "price": "13 SGD",
-      "id": "reclub:9D7AQO",
-      "isNew": false
+      "spots": 1,
+      "price": "12 SGD",
+      "id": "reclub:1M30WZ",
+      "isNew": true
     },
     {
       "source": "reclub",
@@ -71,7 +37,7 @@
       "start": "2026-12-02T20:00:00+08:00",
       "end": "2026-12-02T22:00:00+08:00",
       "capacity": 7,
-      "spots": 0,
+      "spots": 1,
       "price": "13 SGD",
       "id": "reclub:M3JDWP",
       "isNew": false
