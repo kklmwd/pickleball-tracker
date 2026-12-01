@@ -1,15 +1,14 @@
 # Pickleball sessions: East & Jalan Kayu
 
-Updated 1 Dec 2026, 6:30 am SGT. 🆕 = first seen this run.
+Updated 2 Dec 2026, 12:01 am SGT. 🆕 = first seen this run.
 
-**Playtomic**: failed · **Reclub**: 2 found
+**Playtomic**: failed · **Reclub**: 1 found
 
 ## Sessions to join
 
 | When | Area | Venue | Session | Spots | Price | |
 |---|---|---|---|---|---|---|
-| 🆕 Tue, 1 Dec 19:00–21:00 | East | Play! Pickle (Pickleball + Tennis Academy) | 1 Dec  / 7-9 pm  | 1/7 | 12 SGD | [Reclub](https://reclub.co/m/1M30WZ) |
-| Wed, 2 Dec 20:00–22:00 | Jalan Kayu | The Sports Arina @ Jalan Kayu | 2 Dec Evening pickleball @ Jalan Kayu | 1/7 | 13 SGD | [Reclub](https://reclub.co/m/M3JDWP) |
+| Wed, 2 Dec 20:00–22:00 | Jalan Kayu | The Sports Arina @ Jalan Kayu | 2 Dec Evening pickleball @ Jalan Kayu | 2/7 | 13 SGD | [Reclub](https://reclub.co/m/M3JDWP) |
 
 ## Free courts (Playtomic)
 
