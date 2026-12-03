@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T15:06:00.540Z",
+  "generatedAt": "2026-12-03T17:17:01.186Z",
   "sources": {
     "Playtomic": "failed",
-    "Reclub": "3 found"
+    "Reclub": "5 found"
   },
   "warnings": [
     "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
@@ -20,10 +20,10 @@
       "start": "2026-12-04T08:00:00+08:00",
       "end": "2026-12-04T10:00:00+08:00",
       "capacity": 6,
-      "spots": 2,
+      "spots": 0,
       "price": "10 SGD",
       "id": "reclub:50R8T5",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -40,6 +40,23 @@
       "spots": 0,
       "price": "11 SGD",
       "id": "reclub:126W1M",
+      "isNew": false
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "Block 106 HDB Aljunied",
+      "address": "106 Aljunied Crescent, Singapore",
+      "title": "Pickleball at 106 Aljunied Crescent Sheltered Court",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/BT9UIY",
+      "start": "2026-12-05T09:00:00+08:00",
+      "end": "2026-12-05T12:00:00+08:00",
+      "capacity": 8,
+      "spots": 0,
+      "price": "Free",
+      "id": "reclub:BT9UIY",
       "isNew": true
     },
     {
@@ -57,6 +74,23 @@
       "spots": 1,
       "price": "14 SGD",
       "id": "reclub:136NIS",
+      "isNew": false
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "TSA Expo Hall 10",
+      "address": "Somapah Road, Singapore",
+      "title": "Pickleball social Ariane",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/EQCULI",
+      "start": "2026-12-05T11:00:00+08:00",
+      "end": "2026-12-05T13:00:00+08:00",
+      "capacity": 2,
+      "spots": 1,
+      "price": "Free",
+      "id": "reclub:EQCULI",
       "isNew": true
     }
   ]
