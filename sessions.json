@@ -1,30 +1,13 @@
 {
-  "generatedAt": "2026-12-06T20:28:04.110Z",
+  "generatedAt": "2026-12-07T02:31:49.161Z",
   "sources": {
     "Playtomic": "failed",
-    "Reclub": "9 found"
+    "Reclub": "8 found"
   },
   "warnings": [
     "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
   ],
   "sessions": [
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "East",
-      "venue": "Pickle Monster ",
-      "address": "2 Netheravon Road, #03 01, Singapore 508503",
-      "title": "Gavin's Social @ CSC Changi NEW COURT!",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/ZLCT0P",
-      "start": "2026-12-07T09:00:00+08:00",
-      "end": "2026-12-07T12:00:00+08:00",
-      "capacity": 7,
-      "spots": 3,
-      "price": "15 SGD",
-      "id": "reclub:ZLCT0P",
-      "isNew": false
-    },
     {
       "source": "reclub",
       "kind": "meet",
@@ -37,7 +20,7 @@
       "start": "2026-12-07T10:00:00+08:00",
       "end": "2026-12-07T12:00:00+08:00",
       "capacity": 7,
-      "spots": 1,
+      "spots": 0,
       "price": "12 SGD",
       "id": "reclub:WN4LXA",
       "isNew": false
@@ -54,7 +37,7 @@
       "start": "2026-12-07T19:00:00+08:00",
       "end": "2026-12-07T21:00:00+08:00",
       "capacity": 7,
-      "spots": 4,
+      "spots": 3,
       "price": "3.5 SGD",
       "id": "reclub:3BFK9W",
       "isNew": false
@@ -71,7 +54,7 @@
       "start": "2026-12-07T19:00:00+08:00",
       "end": "2026-12-07T21:00:00+08:00",
       "capacity": 8,
-      "spots": 1,
+      "spots": 0,
       "price": "10 SGD",
       "id": "reclub:DTW2OP",
       "isNew": false
@@ -125,7 +108,7 @@
       "spots": 1,
       "price": "12 SGD",
       "id": "reclub:D90730",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -142,7 +125,7 @@
       "spots": 0,
       "price": "13 SGD",
       "id": "reclub:INZWL3",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -156,10 +139,10 @@
       "start": "2026-12-12T20:00:00+08:00",
       "end": "2026-12-12T22:00:00+08:00",
       "capacity": 7,
-      "spots": 5,
+      "spots": 4,
       "price": "2 SGD",
       "id": "reclub:V82HUS",
-      "isNew": true
+      "isNew": false
     }
   ]
 }
