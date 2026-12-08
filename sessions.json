@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T04:22:07.615Z",
+  "generatedAt": "2026-12-08T18:18:25.407Z",
   "sources": {
     "Playtomic": "failed",
-    "Reclub": "4 found"
+    "Reclub": "5 found"
   },
   "warnings": [
     "Playtomic failed: 404 Not Found for https://playtomic.com/api/v1/tenants?sport_id=PICKLEBALL&coordinate=1.3521%2C103.8198&radius=30000&size=100&page=0 (<!DOCTYPE html><html id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\")"
@@ -12,18 +12,18 @@
       "source": "reclub",
       "kind": "meet",
       "area": "East",
-      "venue": "Play! Pickle (Pickleball + Tennis Academy)",
-      "address": "750a Chai Chee Road, #8th Floor, Singapore",
-      "title": "8 Dec / 7-9 pm ",
+      "venue": "TSA Expo Hall 10",
+      "address": "Somapah Road, Singapore",
+      "title": "🍙 Intermediate Social with Daren ",
       "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/D90730",
-      "start": "2026-12-08T19:00:00+08:00",
-      "end": "2026-12-08T21:00:00+08:00",
-      "capacity": 12,
-      "spots": 1,
-      "price": "12 SGD",
-      "id": "reclub:D90730",
-      "isNew": false
+      "url": "https://reclub.co/m/VE7BRC",
+      "start": "2026-12-09T08:00:00+08:00",
+      "end": "2026-12-09T11:00:00+08:00",
+      "capacity": 7,
+      "spots": 5,
+      "price": "16 SGD",
+      "id": "reclub:VE7BRC",
+      "isNew": true
     },
     {
       "source": "reclub",
@@ -58,6 +58,23 @@
       "price": "13 SGD",
       "id": "reclub:INZWL3",
       "isNew": false
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "King's Mansion",
+      "address": "437 Tanjong Katong Road, Marine Parade, Singapore",
+      "title": "Thursday Indoor Aircon Social 🧩2HOUR Fun ",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/9CKY6A",
+      "start": "2026-12-10T19:00:00+08:00",
+      "end": "2026-12-10T21:00:00+08:00",
+      "capacity": 7,
+      "spots": 0,
+      "price": "Free",
+      "id": "reclub:9CKY6A",
+      "isNew": true
     },
     {
       "source": "reclub",
