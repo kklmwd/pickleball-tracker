@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:52:45.678Z",
+  "generatedAt": "2026-12-10T09:32:46.868Z",
   "sources": {
     "Playtomic": "failed",
     "Reclub": "5 found"
@@ -8,23 +8,6 @@
     "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
   ],
   "sessions": [
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "East",
-      "venue": "Changi Simei Community Club",
-      "address": "10 Simei Street 2, Singapore",
-      "title": "Pickleball social with Keith and friends",
-      "club": "east-coast-plan",
-      "url": "https://reclub.co/m/5FAYQN",
-      "start": "2026-12-10T14:00:00+08:00",
-      "end": "2026-12-10T16:00:00+08:00",
-      "capacity": 12,
-      "spots": 3,
-      "price": "40 SGD",
-      "id": "reclub:5FAYQN",
-      "isNew": true
-    },
     {
       "source": "reclub",
       "kind": "meet",
@@ -62,6 +45,23 @@
     {
       "source": "reclub",
       "kind": "meet",
+      "area": "East",
+      "venue": "Block 106 HDB Aljunied",
+      "address": "106 Aljunied Crescent, Singapore",
+      "title": "Pickleball at 106 Aljunied Crescent Sheltered Court",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/U6IAGM",
+      "start": "2026-12-12T09:00:00+08:00",
+      "end": "2026-12-12T12:00:00+08:00",
+      "capacity": 8,
+      "spots": 0,
+      "price": "Free",
+      "id": "reclub:U6IAGM",
+      "isNew": true
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
       "area": "Jalan Kayu",
       "venue": "The Sports Arina @ Jalan Kayu",
       "address": "20a Fernvale Road, Singapore",
@@ -71,10 +71,10 @@
       "start": "2026-12-12T09:00:00+08:00",
       "end": "2026-12-12T11:00:00+08:00",
       "capacity": 14,
-      "spots": 1,
+      "spots": 0,
       "price": "11 SGD",
       "id": "reclub:QNRMNG",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
