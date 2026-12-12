@@ -1,97 +1,29 @@
 {
-  "generatedAt": "2026-12-11T23:24:55.581Z",
+  "generatedAt": "2026-12-12T14:45:27.384Z",
   "sources": {
     "Playtomic": "failed",
-    "Reclub": "5 found"
+    "Reclub": "1 found"
   },
   "warnings": [
-    "Playtomic failed: 404 Not Found for https://playtomic.com/api/v1/tenants?sport_id=PICKLEBALL&coordinate=1.3521%2C103.8198&radius=30000&size=100&page=0 (<!DOCTYPE html><html id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\")"
+    "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
   ],
   "sessions": [
     {
       "source": "reclub",
       "kind": "meet",
       "area": "East",
-      "venue": "Block 106 HDB Aljunied",
-      "address": "106 Aljunied Crescent, Singapore",
-      "title": "Pickleball at 106 Aljunied Crescent Sheltered Court",
+      "venue": "Play! Pickle (Pickleball + Tennis Academy)",
+      "address": "10 Tebing Lane, Singapore",
+      "title": "Pickleball Social with Patrick",
       "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/U6IAGM",
-      "start": "2026-12-12T09:00:00+08:00",
-      "end": "2026-12-12T12:00:00+08:00",
+      "url": "https://reclub.co/m/H7B3MC",
+      "start": "2026-12-14T19:00:00+08:00",
+      "end": "2026-12-14T21:00:00+08:00",
       "capacity": 8,
-      "spots": 0,
-      "price": "Free",
-      "id": "reclub:U6IAGM",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "Jalan Kayu",
-      "venue": "The Sports Arina @ Jalan Kayu",
-      "address": "20a Fernvale Road, Singapore",
-      "title": "12 Dec Morning pickleball @ Jalan Kayu",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/QNRMNG",
-      "start": "2026-12-12T09:00:00+08:00",
-      "end": "2026-12-12T11:00:00+08:00",
-      "capacity": 14,
-      "spots": 0,
-      "price": "11 SGD",
-      "id": "reclub:QNRMNG",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "East",
-      "venue": "The Astrium, Chinese Swimming Club",
-      "address": "34 Amber Road, Singapore 439870",
-      "title": "Indoor Aircon Social 🧩2Hour Fun",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/6BQ5TQ",
-      "start": "2026-12-12T15:00:00+08:00",
-      "end": "2026-12-12T17:00:00+08:00",
-      "capacity": 6,
-      "spots": 3,
-      "price": "16 SGD",
-      "id": "reclub:6BQ5TQ",
+      "spots": 2,
+      "price": "10 SGD",
+      "id": "reclub:H7B3MC",
       "isNew": true
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "East",
-      "venue": "Pasir Ris Primary School",
-      "address": "5 Pasir Ris Street 21, Singapore",
-      "title": "Intermediate Rally 🥒🥎",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/B331Q1",
-      "start": "2026-12-12T17:00:00+08:00",
-      "end": "2026-12-12T19:00:00+08:00",
-      "capacity": 8,
-      "spots": 1,
-      "price": "8 SGD",
-      "id": "reclub:B331Q1",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "East",
-      "venue": "Civil Service Club @ Changi",
-      "address": "2 Netheravon Road, Singapore",
-      "title": "Social Doubles at Changi CSC Court 3",
-      "club": "east-coast-plan",
-      "url": "https://reclub.co/m/V82HUS",
-      "start": "2026-12-12T20:00:00+08:00",
-      "end": "2026-12-12T22:00:00+08:00",
-      "capacity": 7,
-      "spots": 3,
-      "price": "2 SGD",
-      "id": "reclub:V82HUS",
-      "isNew": false
     }
   ]
 }
