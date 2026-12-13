@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T05:57:21.232Z",
+  "generatedAt": "2026-12-13T21:29:22.008Z",
   "sources": {
     "Playtomic": "failed",
-    "Reclub": "3 found"
+    "Reclub": "7 found"
   },
   "warnings": [
     "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
@@ -20,10 +20,10 @@
       "start": "2026-12-14T19:00:00+08:00",
       "end": "2026-12-14T22:00:00+08:00",
       "capacity": 6,
-      "spots": 1,
+      "spots": 0,
       "price": "90 SGD",
       "id": "reclub:V4JGBR",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -37,7 +37,7 @@
       "start": "2026-12-14T19:00:00+08:00",
       "end": "2026-12-14T21:00:00+08:00",
       "capacity": 8,
-      "spots": 2,
+      "spots": 0,
       "price": "10 SGD",
       "id": "reclub:H7B3MC",
       "isNew": false
@@ -57,6 +57,74 @@
       "spots": 0,
       "price": "13 SGD",
       "id": "reclub:6PM998",
+      "isNew": false
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "Play! Pickle (Pickleball + Tennis Academy)",
+      "address": "750a Chai Chee Road, #8th Floor, Singapore",
+      "title": "15 Dec / 7-9 pm ",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/QX5VZX",
+      "start": "2026-12-15T19:00:00+08:00",
+      "end": "2026-12-15T21:00:00+08:00",
+      "capacity": 12,
+      "spots": 0,
+      "price": "12 SGD",
+      "id": "reclub:QX5VZX",
+      "isNew": true
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "The Sports Arina (Expo) HALL 10",
+      "address": "9 Somapah Road, Hall 10 Singapore Expo, Singapore 487370",
+      "title": "Vole Paddle Testing & Social Play with Vole Players",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/V5Y30G",
+      "start": "2026-12-15T19:00:00+08:00",
+      "end": "2026-12-15T22:00:00+08:00",
+      "capacity": 20,
+      "spots": 15,
+      "price": "30 SGD",
+      "id": "reclub:V5Y30G",
+      "isNew": true
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "Play! Pickle (Pickleball + Tennis Academy)",
+      "address": "750a Chai Chee Road, #8th Floor, Singapore",
+      "title": "*LT Pro 48 ball* Intermediate game (16/12)",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/D4D4Z5",
+      "start": "2026-12-16T19:00:00+08:00",
+      "end": "2026-12-16T21:00:00+08:00",
+      "capacity": 13,
+      "spots": 0,
+      "price": "12 SGD",
+      "id": "reclub:D4D4Z5",
+      "isNew": true
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "Jalan Kayu",
+      "venue": "The Sports Arina @ Jalan Kayu",
+      "address": "20a Fernvale Road, Singapore",
+      "title": "16 Dec Evening pickleball @ Jalan Kayu",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/RY46ZX",
+      "start": "2026-12-16T20:00:00+08:00",
+      "end": "2026-12-16T22:00:00+08:00",
+      "capacity": 7,
+      "spots": 0,
+      "price": "13 SGD",
+      "id": "reclub:RY46ZX",
       "isNew": true
     }
   ]
