@@ -1,63 +1,29 @@
 {
-  "generatedAt": "2026-12-13T21:29:22.008Z",
+  "generatedAt": "2026-12-14T13:59:11.343Z",
   "sources": {
     "Playtomic": "failed",
-    "Reclub": "7 found"
+    "Reclub": "6 found"
   },
   "warnings": [
-    "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
+    "Playtomic failed: 404 Not Found for https://playtomic.com/api/v1/tenants?sport_id=PICKLEBALL&coordinate=1.3521%2C103.8198&radius=30000&size=100&page=0 (<!DOCTYPE html><html id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\")"
   ],
   "sessions": [
     {
       "source": "reclub",
       "kind": "meet",
       "area": "East",
-      "venue": "Pickle Monster ",
-      "address": "2 Netheravon Road, #03 01, Singapore 508503",
-      "title": "Picklebuddies @ pickle monster ",
+      "venue": "The Sports Arina (Expo) HALL 10",
+      "address": "9 Somapah Road, Hall 10 Singapore Expo, Singapore 487370",
+      "title": "Gavin's Social @ Expo HALL 10!",
       "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/V4JGBR",
-      "start": "2026-12-14T19:00:00+08:00",
-      "end": "2026-12-14T22:00:00+08:00",
-      "capacity": 6,
-      "spots": 0,
-      "price": "90 SGD",
-      "id": "reclub:V4JGBR",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "East",
-      "venue": "Play! Pickle (Pickleball + Tennis Academy)",
-      "address": "10 Tebing Lane, Singapore",
-      "title": "Pickleball Social with Patrick",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/H7B3MC",
-      "start": "2026-12-14T19:00:00+08:00",
-      "end": "2026-12-14T21:00:00+08:00",
-      "capacity": 8,
-      "spots": 0,
-      "price": "10 SGD",
-      "id": "reclub:H7B3MC",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "Jalan Kayu",
-      "venue": "The Sports Arina @ Jalan Kayu",
-      "address": "20a Fernvale Road, Singapore",
-      "title": "14 Dec Evening pickleball @ Jalan Kayu",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/6PM998",
-      "start": "2026-12-14T20:00:00+08:00",
-      "end": "2026-12-14T22:00:00+08:00",
+      "url": "https://reclub.co/m/TMTN4F",
+      "start": "2026-12-15T08:00:00+08:00",
+      "end": "2026-12-15T11:00:00+08:00",
       "capacity": 7,
-      "spots": 0,
-      "price": "13 SGD",
-      "id": "reclub:6PM998",
-      "isNew": false
+      "spots": 5,
+      "price": "15 SGD",
+      "id": "reclub:TMTN4F",
+      "isNew": true
     },
     {
       "source": "reclub",
@@ -71,10 +37,10 @@
       "start": "2026-12-15T19:00:00+08:00",
       "end": "2026-12-15T21:00:00+08:00",
       "capacity": 12,
-      "spots": 0,
+      "spots": 2,
       "price": "12 SGD",
       "id": "reclub:QX5VZX",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -91,7 +57,7 @@
       "spots": 15,
       "price": "30 SGD",
       "id": "reclub:V5Y30G",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -108,6 +74,23 @@
       "spots": 0,
       "price": "12 SGD",
       "id": "reclub:D4D4Z5",
+      "isNew": false
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "The Astrium, Chinese Swimming Club",
+      "address": "34 Amber Road, Singapore 439870",
+      "title": "Indoor weather-proof Pickleball singles",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/8DJFNX",
+      "start": "2026-12-16T19:00:00+08:00",
+      "end": "2026-12-16T22:00:00+08:00",
+      "capacity": 4,
+      "spots": 2,
+      "price": "10 SGD",
+      "id": "reclub:8DJFNX",
       "isNew": true
     },
     {
@@ -125,7 +108,7 @@
       "spots": 0,
       "price": "13 SGD",
       "id": "reclub:RY46ZX",
-      "isNew": true
+      "isNew": false
     }
   ]
 }
