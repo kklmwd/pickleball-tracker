@@ -1,6 +1,6 @@
 # Pickleball sessions: East & Jalan Kayu
 
-Updated 17 Dec 2026, 1:48 pm SGT. 🆕 = first seen this run.
+Updated 17 Dec 2026, 8:58 pm SGT. 🆕 = first seen this run.
 
 **Playtomic**: failed · **Reclub**: 3 found
 
@@ -8,9 +8,9 @@ Updated 17 Dec 2026, 1:48 pm SGT. 🆕 = first seen this run.
 
 | When | Area | Venue | Session | Spots | Price | |
 |---|---|---|---|---|---|---|
-| Thu, 17 Dec 17:00–20:00 | East | 400 Tampines St 41 | 🥳 FREE Evening Drilling at Tampines | 3/4 | 0 SGD | [Reclub](https://reclub.co/m/3IPXPW) |
-| 🆕 Thu, 17 Dec 17:00–19:00 | Jalan Kayu | The Sports Arina @ Jalan Kayu | Today 1Court 2hours 6 pax @ Jalan Kayu | 4/6 | 12 SGD | [Reclub](https://reclub.co/m/VAUSEO) |
-| Thu, 17 Dec 19:00–21:00 | East | King's Mansion | Aircon Indoor Social 🧩2HOUR FUN❄️ | 4/7 | Free | [Reclub](https://reclub.co/m/H6UDC6) |
+| 🆕 Sat, 19 Dec 08:00–10:00 | Jalan Kayu | The Sports Arina @ Jalan Kayu | 19 Dec Morning pickleball @ Jalan Kayu | 0/7 | 11 SGD | [Reclub](https://reclub.co/m/0VL200) |
+| 🆕 Sat, 19 Dec 09:00–12:00 | East | Block 106 HDB Aljunied | Pickleball at 106 Aljunied Crescent Sheltered Court | 0/8 | Free | [Reclub](https://reclub.co/m/YQ3INK) |
+| 🆕 Sat, 19 Dec 14:00–17:00 | East | Katong Community Centre | 3H2C Pickleball Social | 0/14 | 10 SGD | [Reclub](https://reclub.co/m/5FK1VN) |
 
 ## Free courts (Playtomic)
 
