@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:01:41.550Z",
+  "generatedAt": "2026-12-17T05:48:21.298Z",
   "sources": {
     "Playtomic": "failed",
     "Reclub": "3 found"
@@ -28,6 +28,23 @@
     {
       "source": "reclub",
       "kind": "meet",
+      "area": "Jalan Kayu",
+      "venue": "The Sports Arina @ Jalan Kayu",
+      "address": "20a Fernvale Road, Singapore",
+      "title": "Today 1Court 2hours 6 pax @ Jalan Kayu",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/VAUSEO",
+      "start": "2026-12-17T17:00:00+08:00",
+      "end": "2026-12-17T19:00:00+08:00",
+      "capacity": 6,
+      "spots": 4,
+      "price": "12 SGD",
+      "id": "reclub:VAUSEO",
+      "isNew": true
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
       "area": "East",
       "venue": "King's Mansion",
       "address": "12 Amber Gardens, Singapore",
@@ -40,23 +57,6 @@
       "spots": 4,
       "price": "Free",
       "id": "reclub:H6UDC6",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "Jalan Kayu",
-      "venue": "The Sports Arina @ Jalan Kayu",
-      "address": "20a Fernvale Road, Singapore",
-      "title": "19 Dec Morning pickleball @ Jalan Kayu",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/0VL200",
-      "start": "2026-12-19T08:00:00+08:00",
-      "end": "2026-12-19T10:00:00+08:00",
-      "capacity": 7,
-      "spots": 0,
-      "price": "11 SGD",
-      "id": "reclub:0VL200",
       "isNew": false
     }
   ]
