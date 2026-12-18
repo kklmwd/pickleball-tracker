@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T17:42:43.508Z",
+  "generatedAt": "2026-12-18T21:56:57.063Z",
   "sources": {
     "Playtomic": "failed",
     "Reclub": "4 found"
   },
   "warnings": [
-    "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
+    "Playtomic failed: 404 Not Found for https://playtomic.com/api/v1/tenants?sport_id=PICKLEBALL&coordinate=1.3521%2C103.8198&radius=30000&size=100&page=0 (<!DOCTYPE html><html id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\")"
   ],
   "sessions": [
     {
