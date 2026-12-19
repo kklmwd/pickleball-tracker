@@ -1,6 +1,6 @@
 # Pickleball sessions: East & Jalan Kayu
 
-Updated 20 Dec 2026, 5:14 am SGT. 🆕 = first seen this run.
+Updated 20 Dec 2026, 7:52 am SGT. 🆕 = first seen this run.
 
 **Playtomic**: failed · **Reclub**: 4 found
 
@@ -19,6 +19,6 @@ _No free court slots found._
 
 <details><summary>Warnings</summary>
 
-- Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)
+- Playtomic failed: 404 Not Found for https://playtomic.com/api/v1/tenants?sport_id=PICKLEBALL&coordinate=1.3521%2C103.8198&radius=30000&size=100&page=0 (<!DOCTYPE html><html id="__next_error__"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel=")
 
 </details>
