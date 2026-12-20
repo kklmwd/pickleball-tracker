@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T12:09:28.963Z",
+  "generatedAt": "2026-12-20T17:18:20.922Z",
   "sources": {
     "Playtomic": "failed",
-    "Reclub": "5 found"
+    "Reclub": "6 found"
   },
   "warnings": [
-    "Playtomic failed: 404 Not Found for https://playtomic.com/api/v1/tenants?sport_id=PICKLEBALL&coordinate=1.3521%2C103.8198&radius=30000&size=100&page=0 (<!DOCTYPE html><html id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\")"
+    "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
   ],
   "sessions": [
     {
@@ -20,10 +20,10 @@
       "start": "2026-12-21T08:00:00+08:00",
       "end": "2026-12-21T11:00:00+08:00",
       "capacity": 6,
-      "spots": 3,
+      "spots": 1,
       "price": "12 SGD",
       "id": "reclub:YFVMCS",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -54,7 +54,7 @@
       "start": "2026-12-21T10:00:00+08:00",
       "end": "2026-12-21T12:00:00+08:00",
       "capacity": 4,
-      "spots": 0,
+      "spots": 1,
       "price": "70 SGD",
       "id": "reclub:VWYFOF",
       "isNew": false
@@ -91,6 +91,23 @@
       "spots": 0,
       "price": "13 SGD",
       "id": "reclub:V3X65S",
+      "isNew": false
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "Paya Lebar MRT Station (EW8)",
+      "address": "30 Paya Lebar Road, Singapore",
+      "title": "Christmas Indoor Aircon🧩2HOUR FUN",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/OB2IUV",
+      "start": "2026-12-22T16:30:00+08:00",
+      "end": "2026-12-22T18:30:00+08:00",
+      "capacity": 7,
+      "spots": 6,
+      "price": "12 SGD",
+      "id": "reclub:OB2IUV",
       "isNew": true
     }
   ]
