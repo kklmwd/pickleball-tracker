@@ -1,47 +1,13 @@
 {
-  "generatedAt": "2026-12-21T05:34:54.853Z",
+  "generatedAt": "2026-12-21T15:10:32.680Z",
   "sources": {
     "Playtomic": "failed",
     "Reclub": "4 found"
   },
   "warnings": [
-    "Playtomic failed: 404 Not Found for https://playtomic.com/api/v1/tenants?sport_id=PICKLEBALL&coordinate=1.3521%2C103.8198&radius=30000&size=100&page=0 (<!DOCTYPE html><html id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\")"
+    "Playtomic failed: https://playtomic.com/api/v1 blocked this network (403)"
   ],
   "sessions": [
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "East",
-      "venue": "Play! Pickle (Pickleball + Tennis Academy)",
-      "address": "10 Tebing Lane, Singapore",
-      "title": "Pickleball Social with Patrick",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/3VAT1S",
-      "start": "2026-12-21T19:00:00+08:00",
-      "end": "2026-12-21T21:00:00+08:00",
-      "capacity": 8,
-      "spots": 0,
-      "price": "10 SGD",
-      "id": "reclub:3VAT1S",
-      "isNew": false
-    },
-    {
-      "source": "reclub",
-      "kind": "meet",
-      "area": "Jalan Kayu",
-      "venue": "The Sports Arina @ Jalan Kayu",
-      "address": "20a Fernvale Road, Singapore",
-      "title": "21 Dec Evening pickleball @ Jalan Kayu",
-      "club": "pickleball-players-sg",
-      "url": "https://reclub.co/m/V3X65S",
-      "start": "2026-12-21T20:00:00+08:00",
-      "end": "2026-12-21T22:00:00+08:00",
-      "capacity": 7,
-      "spots": 0,
-      "price": "13 SGD",
-      "id": "reclub:V3X65S",
-      "isNew": false
-    },
     {
       "source": "reclub",
       "kind": "meet",
@@ -71,9 +37,43 @@
       "start": "2026-12-22T19:00:00+08:00",
       "end": "2026-12-22T21:00:00+08:00",
       "capacity": 12,
-      "spots": 1,
+      "spots": 0,
       "price": "12 SGD",
       "id": "reclub:2FIU5B",
+      "isNew": false
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "East",
+      "venue": "ActiveSG Sport Park @ Bedok North",
+      "address": "3 Bedok North Street 2, Singapore",
+      "title": "Social Chill Wed @ Bedok North",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/JPGK7Z",
+      "start": "2026-12-23T20:00:00+08:00",
+      "end": "2026-12-23T22:00:00+08:00",
+      "capacity": 7,
+      "spots": 2,
+      "price": "5 SGD",
+      "id": "reclub:JPGK7Z",
+      "isNew": true
+    },
+    {
+      "source": "reclub",
+      "kind": "meet",
+      "area": "Jalan Kayu",
+      "venue": "The Sports Arina @ Jalan Kayu",
+      "address": "20a Fernvale Road, Singapore",
+      "title": "23 Dec Evening pickleball @ Jalan Kayu",
+      "club": "pickleball-players-sg",
+      "url": "https://reclub.co/m/28IO2Z",
+      "start": "2026-12-23T20:00:00+08:00",
+      "end": "2026-12-23T22:00:00+08:00",
+      "capacity": 7,
+      "spots": 0,
+      "price": "13 SGD",
+      "id": "reclub:28IO2Z",
       "isNew": true
     }
   ]
