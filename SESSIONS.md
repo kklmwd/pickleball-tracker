@@ -1,16 +1,17 @@
 # Pickleball sessions: East & Jalan Kayu
 
-Updated 23 Dec 2026, 1:57 pm SGT. 🆕 = first seen this run.
+Updated 23 Dec 2026, 9:44 pm SGT. 🆕 = first seen this run.
 
-**Playtomic**: failed · **Reclub**: 3 found
+**Playtomic**: failed · **Reclub**: 4 found
 
 ## Sessions to join
 
 | When | Area | Venue | Session | Spots | Price | |
 |---|---|---|---|---|---|---|
-| Wed, 23 Dec 20:00–22:00 | East | ActiveSG Sport Park @ Bedok North | Social Chill Wed @ Bedok North | 0/7 | Free | [Reclub](https://reclub.co/m/JPGK7Z) |
-| Wed, 23 Dec 20:00–22:00 | Jalan Kayu | The Sports Arina @ Jalan Kayu | 23 Dec Evening pickleball @ Jalan Kayu | 0/7 | 13 SGD | [Reclub](https://reclub.co/m/28IO2Z) |
+| 🆕 Thu, 24 Dec 08:00–11:00 | East | 430 Tampines Street 41 | Gavin's Social 🥒! | 0/7 | 1 SGD | [Reclub](https://reclub.co/m/QO9IL0) |
 | Fri, 25 Dec 07:00–08:00 | East | ActiveSG Sport Park @ Bedok North | 🎄🎁Christmas Social Doubles 🎄🎁 | 0/5 | 3 SGD | [Reclub](https://reclub.co/m/NBLNLQ) |
+| 🆕 Sat, 26 Dec 09:00–12:00 | East | Block 106 HDB Aljunied | Pickleball at 106 Aljunied Crescent Sheltered Court | 0/8 | Free | [Reclub](https://reclub.co/m/8A5PDR) |
+| 🆕 Sat, 26 Dec 09:00–11:00 | Jalan Kayu | The Sports Arina @ Jalan Kayu | 26 Dec Morning pickleball @ Jalan Kayu | 0/14 | 11 SGD | [Reclub](https://reclub.co/m/F3S079) |
 
 ## Free courts (Playtomic)
 
