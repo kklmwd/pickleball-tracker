@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:11:02.855Z",
+  "generatedAt": "2026-12-27T19:43:32.479Z",
   "sources": {
     "Playtomic": "failed",
     "Reclub": "4 found"
@@ -23,7 +23,7 @@
       "spots": 1,
       "price": "10 SGD",
       "id": "reclub:AQ4B4A",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -37,10 +37,10 @@
       "start": "2026-12-28T20:00:00+08:00",
       "end": "2026-12-28T22:00:00+08:00",
       "capacity": 7,
-      "spots": 0,
+      "spots": 1,
       "price": "13 SGD",
       "id": "reclub:QD88UJ",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -57,7 +57,7 @@
       "spots": 2,
       "price": "12 SGD",
       "id": "reclub:G5UYWS",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
