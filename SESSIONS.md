@@ -1,6 +1,6 @@
 # Pickleball sessions: East & Jalan Kayu
 
-Updated 30 Dec 2026, 7:33 am SGT. 🆕 = first seen this run.
+Updated 30 Dec 2026, 2:17 pm SGT. 🆕 = first seen this run.
 
 **Playtomic**: failed · **Reclub**: 3 found
 
