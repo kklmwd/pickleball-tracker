@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:50:26.406Z",
+  "generatedAt": "2026-12-30T23:36:31.377Z",
   "sources": {
     "Playtomic": "failed",
     "Reclub": "5 found"
@@ -23,7 +23,7 @@
       "spots": 1,
       "price": "18 SGD",
       "id": "reclub:92X52L",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -74,7 +74,7 @@
       "spots": 0,
       "price": "Free",
       "id": "reclub:O04LJW",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
@@ -91,7 +91,7 @@
       "spots": 0,
       "price": "11 SGD",
       "id": "reclub:H75EL6",
-      "isNew": true
+      "isNew": false
     }
   ]
 }
