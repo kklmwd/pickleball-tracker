@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T13:38:49.327Z",
+  "generatedAt": "2027-01-02T19:58:44.979Z",
   "sources": {
     "Playtomic": "failed",
     "Reclub": "2 found"
@@ -23,7 +23,7 @@
       "spots": 0,
       "price": "3.5 SGD",
       "id": "reclub:1VON2P",
-      "isNew": true
+      "isNew": false
     },
     {
       "source": "reclub",
